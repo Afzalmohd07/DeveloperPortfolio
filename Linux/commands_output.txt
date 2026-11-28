@@ -1,0 +1,57 @@
+### ls -la ~
+total 72
+drwxr-x--- 10 afzal afzal 4096 Nov 28 16:53 .
+drwxr-xr-x  3 root  root  4096 Oct 30 17:57 ..
+-rw-------  1 afzal afzal 4800 Nov 28 15:53 .bash_history
+-rw-r--r--  1 afzal afzal  220 Oct 30 17:57 .bash_logout
+-rw-r--r--  1 afzal afzal 3771 Oct 30 17:57 .bashrc
+drwxr-x---  4 afzal afzal 4096 Oct 30 18:01 .cache
+drwxr-x---  3 afzal afzal 4096 Oct 30 18:01 .config
+-rw-r--r--  1 afzal afzal   88 Nov 28 16:43 .gitconfig
+drwxr-xr-x  2 afzal afzal 4096 Oct 30 18:01 .landscape
+-rw-------  1 afzal afzal   20 Nov 28 16:53 .lesshst
+drwx------  3 afzal afzal 4096 Oct 30 18:13 .local
+-rw-r--r--  1 afzal afzal    0 Nov 28 15:48 .motd_shown
+-rw-r--r--  1 afzal afzal  807 Oct 30 17:57 .profile
+drwxr-xr-x  8 afzal afzal 4096 Nov 28 16:50 DeveloperPortfolio
+drwxr-xr-x  7 afzal afzal 4096 Oct 31 07:51 Downloads
+drwxr-xr-x  2 afzal afzal 4096 Oct 31 07:49 cse103_backups
+drwxr-xr-x  4 afzal afzal 4096 Nov  3 15:08 cse103_lab
+-rw-r--r--  1 afzal afzal  360 Nov 28 16:49 portfolio_vars.sh
+### ps aux | head -10
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.4  24476 15628 ?        Ss   16:18   0:03 /sbin/init
+root           2  0.0  0.0   3820  2648 hvc0     Sl+  16:18   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   16:18   0:00 init-watcher
+root           8  0.0  0.0   3820  2292 hvc0     Sl+  16:18   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          81  0.0  0.5  50680 20076 ?        S<s  16:18   0:00 /usr/lib/systemd/systemd-journald
+systemd+     118  0.0  0.3  22420 14520 ?        Ss   16:18   0:00 /usr/lib/systemd/systemd-resolved
+root         129  0.0  0.3  34668 11952 ?        Ss   16:18   0:02 /usr/lib/systemd/systemd-udevd
+root         158  0.0  0.0   2888  2016 ?        Ss   16:19   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         159  0.0  0.0   4472  3120 ?        Ss   16:19   0:00 /usr/sbin/cron -f -P
+### df -h
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         195G   58G  138G  30% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            1.9G   36K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  3.4M  1.9G   1% /init
+none            1.9G  496K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   80K  1.9G   1% /mnt/wslg/doc
+C:\             195G   58G  138G  30% /mnt/c
+D:\             271G  103M  271G   1% /mnt/d
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.9G     0  1.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           382M   12K  382M   1% /run/user/1000
+### free -h
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       445Mi       3.3Gi       4.1Mi       136Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
