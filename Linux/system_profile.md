@@ -6,7 +6,7 @@
 | CPU Cores | 4 |
 | Total RAM | 3.7Gi |
 | Available RAM | 3.3Gi |
-| Primary Storage | 722.9M (HDD) |
+| Primary Storage | 466 GB HDD (Hitachi HTS545050A7E380) |
 | Operating System | Ubuntu 26.04.1 LTS |
 | Kernel Version | 6.18.58.1-microsoft-standard-WSL2 |
 
