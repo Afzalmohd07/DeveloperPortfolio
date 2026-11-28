@@ -1,0 +1,14 @@
+==========================================================
+ System Report | Mohd Afzal | Roll No: 2601730346 | Sat Nov 28 17:00:47 UTC 2026
+==========================================================
+CPU Model : Intel(R) Core(TM) i3-2365M CPU @ 1.40GHz
+CPU Cores : 4
+Total Memory: 3.7Gi
+Used Memory : 456Mi
+Top 3 processes by CPU usage:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+afzal       1969  100  0.1   7160  4412 pts/0    R+   17:00   0:00 ps aux
+afzal       1959 25.0  0.0   4948  3676 pts/0    S+   17:00   0:00 bash ./ShellScripts/sysinfo.sh
+root           1  0.1  0.4  24476 15628 ?        Ss   16:18   0:03 /sbin/init
+==========================================================
+Report generated successfully.
