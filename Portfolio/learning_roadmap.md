@@ -12,7 +12,7 @@
 - **Certification (before the end of Semester 2):** a beginner web development or Python certification, for example Meta Front-End Developer or Google IT Automation with Python.
 
 ## Semester 3 onwards
-- **Chosen track:** Full-Stack Development.
+- **Chosen track:** DATA Science.
 - **Why:** I enjoy building things I can see working, and a full-stack skill set lets me build complete projects from start to finish.
 - **Planned skills:** JavaScript frameworks (React), Node.js and a backend language, REST API design, databases, deployment.
 - **Planned projects:** a personal blog, a task manager web app and a REST API with a database.
